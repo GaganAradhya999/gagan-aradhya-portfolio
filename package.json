@@ -1,5 +1,5 @@
 {
-  "name": "ashthetic-portfolio-final",
+  "name": "gagan-aradhya-portfolio",
   "version": "1.0.0",
   "private": true,
   "scripts": {
@@ -20,5 +20,7 @@
   "devDependencies": {
     "@vitejs/plugin-react": "^5.1.0",
     "vite": "^5.0.0"
-  }
+  },
+  "description": "Personal portfolio of Gagan Aradhya \u2014 projects, skills, certifications and resume. Built with React and Vite.",
+  "author": "Gagan Aradhya"
 }
