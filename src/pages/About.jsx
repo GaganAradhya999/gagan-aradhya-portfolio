@@ -71,7 +71,7 @@ const AboutMe = () => {
         </p>
 
         <p style={{ fontSize: "1.05rem", color: "rgba(255,255,255,0.85)" }}>
-          I’m a <strong>3rd-year</strong> undergraduate (Computer Science / CSBS) with hands-on experience
+          I’m a <strong>final-year</strong> undergraduate (Computer Science / CSBS) with hands-on experience
           on Python-based analytics and backend tooling. My core languages and tools include:
           <strong> Python, C, C++, SQL, REST APIs</strong>. I enjoy designing systems that are robust,
           testable and easy to maintain.
@@ -164,7 +164,7 @@ const AboutMe = () => {
                     fontSize: "1.25rem",
                   }}
                 >
-                  3rd-Year — Computer Science / CSBS
+                  Final Year — Computer Science / CSBS
                 </h4>
 
                 {/* NOTE: If your resume has a specific college name, replace the line below */}

@@ -2,6 +2,12 @@ import React from 'react'
 import { motion } from 'framer-motion'
 
 const PROJECTS = [
+{
+title: '📢 KPSC Smart Notifier',
+desc: 'Automation that watches the KPSC notifications page every 5 minutes, downloads new recruitment PDFs, extracts details with a local LLM, deduplicates with SQLite, and alerts on email + WhatsApp so no deadline is missed.',
+ss: '/portfolio.jpg',
+tech: ['Python', 'Web Scraping', 'Ollama LLM', 'SQLite', 'WhatsApp API']
+},
   {
     title: '💰 Built a UPI Scam Detector',
     desc: 'A rule-based + pattern-analysis system that evaluates UPI transaction metadata to identify suspicious patterns. Designed for fraud detection, first-level transaction screening, and FinTech safety automation.',
